@@ -1,4 +1,4 @@
-load("//kernel-6.1:modules.bzl", "get_gki_modules_list")
+load("//common:modules.bzl", "get_gki_modules_list")
 
 mgk_module_outs = [m for m in get_gki_modules_list("arm64") if m not in ("drivers/block/zram/zram.ko", "mm/zsmalloc.ko")] + [
     "drivers/firmware/arm_ffa/ffa-module.ko",
